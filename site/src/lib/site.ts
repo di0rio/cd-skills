@@ -4,7 +4,7 @@ export const site = {
 	repo: "di0rio/cd-skills",
 	branch: "main",
 	github: "https://github.com/di0rio/cd-skills",
-	portfolio: "https://cauadiorio.vercel.app",
+	portfolio: "https://di0rio.dev",
 	// Na Vercel usa o domínio de produção do projeto; local, o dev server.
 	url: process.env.VERCEL_PROJECT_PRODUCTION_URL
 		? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`

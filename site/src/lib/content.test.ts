@@ -96,10 +96,10 @@ describe("idioma", () => {
 
 	test("caminho do portfólio ganha o prefixo do idioma; URL inteira não muda", () => {
 		expect(portfolioUrl("pt", "/blog/x")).toBe(
-			"https://cauadiorio.vercel.app/blog/x",
+			"https://di0rio.dev/blog/x",
 		);
 		expect(portfolioUrl("en", "/blog/x")).toBe(
-			"https://cauadiorio.vercel.app/en/blog/x",
+			"https://di0rio.dev/en/blog/x",
 		);
 		expect(portfolioUrl("en", "https://github.com/x")).toBe(
 			"https://github.com/x",

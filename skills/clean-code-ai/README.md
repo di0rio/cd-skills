@@ -68,7 +68,7 @@ It is a smoke test, not proof: one run per setup, an LLM judge, and tasks I wrot
 
 `clean-code-ai` merges `pragmatic-code` with an earlier `clean-code-ai` draft of mine, and replaces `pragmatic-code`.
 
-Thanks to [ponytail](https://ponytail.dev/), which shaped how this skill is written: short, with a clear trigger description and a fixed reply format. The story behind the skill and what I learned from it is in the post [a skill que escrevi pra IA parar de complicar meu código](https://cauadiorio.vercel.app/blog/skill-de-codigo-pragmatico) (Portuguese, with an English version on the same site).
+Thanks to [ponytail](https://ponytail.dev/), which shaped how this skill is written: short, with a clear trigger description and a fixed reply format. The story behind the skill and what I learned from it is in the post [a skill que escrevi pra IA parar de complicar meu código](https://di0rio.dev/blog/skill-de-codigo-pragmatico) (Portuguese, with an English version on the same site).
 
 ## License
 

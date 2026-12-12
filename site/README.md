@@ -2,7 +2,7 @@
 
 The website for the skills in this repo. It reads `../skills/*` at build time and generates everything from it: add a folder in `skills/` and it gets a page and an entry on the home, with no code changes.
 
-Next.js 16 (App Router), React 19, Tailwind v4, Biome and Bun, with the [cd/ui](https://cd-ui.vercel.app) components. Portuguese at `/`, English at `/en`.
+Next.js 16 (App Router), React 19, Tailwind v4, Biome and Bun, with the [cd/ui](https://cd-ui.di0rio.dev) components. Portuguese at `/`, English at `/en`.
 
 ## Run
 
