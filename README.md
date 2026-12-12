@@ -2,7 +2,7 @@
 
 Skills I wrote for AI coding agents (Claude Code, Codex, Cursor and others). Each one is a single `SKILL.md`, with a Portuguese version next to it (`SKILL.pt.md`).
 
-Browse them at [cd-skills.vercel.app](https://cd-skills.vercel.app).
+Browse them at [cd-skills.di0rio.dev](https://cd-skills.di0rio.dev).
 
 | Skill | What it does |
 | --- | --- |

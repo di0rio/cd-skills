@@ -56,7 +56,7 @@ Rehearsal and scripted capture need Playwright (with Chromium or Edge). The edit
 
 ## Background
 
-I wrote this skill to make the project videos for [my portfolio](https://cauadiorio.vercel.app/projetos). It started as manual-only (the agent plans, I record in Recordly); the videos that ended up on the site were captured by script, so scripted mode became part of the skill. The story is in the post [vídeos de demo que mostram o produto](https://cauadiorio.vercel.app/blog/videos-de-demo-do-portfolio) (Portuguese, with an English version on the same site).
+I wrote this skill to make the project videos for [my portfolio](https://di0rio.dev/projetos). It started as manual-only (the agent plans, I record in Recordly); the videos that ended up on the site were captured by script, so scripted mode became part of the skill. The story is in the post [vídeos de demo que mostram o produto](https://di0rio.dev/blog/videos-de-demo-do-portfolio) (Portuguese, with an English version on the same site).
 
 ## License
 

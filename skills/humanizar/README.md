@@ -41,7 +41,7 @@ The agent looks for your published writing first. If there isn't any, it writes 
 
 ## Background
 
-The story, with the before and after of each round, is in the post [a skill que eu fiz pra IA escrever do meu jeito](https://cauadiorio.vercel.app/blog/skill-humanizar) (Portuguese, with an English version on the same site).
+The story, with the before and after of each round, is in the post [a skill que eu fiz pra IA escrever do meu jeito](https://di0rio.dev/blog/skill-humanizar) (Portuguese, with an English version on the same site).
 
 ## License
 
