@@ -1,6 +1,6 @@
 # cd-skills site
 
-The website for the skills in this repo. It reads `../skills/*` at build time and generates everything from it: add a folder in `skills/` and it gets a page and an entry on the home, with no code changes.
+The website for this repo. The tools I use but didn't write are listed in `src/lib/setup.ts` (and in the root `README.md`). For the skills in this repo, it reads `../skills/*` at build time and generates everything from it: add a folder in `skills/` and it gets a page and an entry on the home, with no code changes.
 
 Next.js 16 (App Router), React 19, Tailwind v4, Biome and Bun, with the [cd/ui](https://cd-ui.di0rio.dev) components. Portuguese at `/`, English at `/en`.
 

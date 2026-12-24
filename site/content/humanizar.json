@@ -27,7 +27,7 @@
 		"title": { "pt": "o que ela pega", "en": "what it catches" },
 		"items": [
 			{
-			"pt": "descrições abstratas como \"do banco até a tela\"",
+				"pt": "descrições abstratas como \"do banco até a tela\"",
 				"en": "abstract ranges like \"from the database to the screen\""
 			},
 			{
@@ -39,7 +39,7 @@
 				"en": "a colon followed by a list of three"
 			},
 			{
-			"pt": "metáfora engenhosa que não fica clara para quem lê",
+				"pt": "metáfora engenhosa que não fica clara para quem lê",
 				"en": "a clever image nobody gets"
 			},
 			{

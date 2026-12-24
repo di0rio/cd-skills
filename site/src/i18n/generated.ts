@@ -8,20 +8,31 @@ export const translations = {
 	pt: {
 		app: {
 			meta: {
-				description: "Skills que escrevi para agentes de IA, como Claude Code, Codex e Cursor, trabalharem com as regras que uso no meu dia a dia. O código é aberto e a licença é MIT.",
+				description: "Como eu trabalho com agentes de IA: as skills e ferramentas que uso todo dia, as que entram de vez em quando e as que eu escrevi, com código aberto.",
 			},
 			home: {
 				hero: {
-					eyebrow: (v: { count: string }) => `// ${v.count} skills para Claude Code e outros agentes`,
+					eyebrow: "// como eu trabalho com agentes de IA",
 					line1: "regras para a IA",
 					line2: "trabalhar do meu jeito.",
-					sub: "Cada skill vem em um `SKILL.md`, em português e inglês, e pode ser instalada com um comando. Código aberto, licença MIT.",
-					browse: "ver as skills",
+					sub: (v: { count: string }) => `Meu setup pra codar: o que uso todo dia, o que entra de vez em quando e as ${v.count} skills que eu escrevi, que você instala com um comando.`,
+					browse: "ver o setup",
 					avatar: "Cauã, quem escreveu as skills",
+				},
+				setup: {
+					label: "todo dia",
+					title: "como eu trabalho.",
+					intro: "As skills e ferramentas que uso o tempo todo pra codar, separadas pelo que cada uma resolve.",
+					private: "privada",
+				},
+				sometimes: {
+					label: "às vezes",
+					title: "de vez em quando.",
+					intro: "Essas entram quando a tarefa pede. A maioria é pra interface.",
 				},
 				skills: {
 					label: "skills",
-					title: "skills que fazem parte do meu trabalho.",
+					title: "as que eu escrevi.",
 					open: "ver skill",
 					removed: "removido",
 					added: "adicionado",
@@ -160,20 +171,31 @@ export const translations = {
 	en: {
 		app: {
 			meta: {
-				description: "Skills I wrote to help AI agents like Claude Code, Codex and Cursor follow the rules I use in my own work. The code is open source under the MIT license.",
+				description: "How I work with AI agents: the skills and tools I use every day, the ones I reach for now and then, and the ones I wrote, all open source.",
 			},
 			home: {
 				hero: {
-					eyebrow: (v: { count: string }) => `// ${v.count} skills for Claude Code and other agents`,
+					eyebrow: "// how I work with AI agents",
 					line1: "rules so AI",
 					line2: "works the way I do.",
-					sub: "Each skill is one `SKILL.md`, in Portuguese and English. One command installs it. Free, MIT.",
-					browse: "see the skills",
+					sub: (v: { count: string }) => `My coding setup: what I use every day, what I reach for now and then, and the ${v.count} skills I wrote, which you can install with one command.`,
+					browse: "see the setup",
 					avatar: "Cauã, who wrote the skills",
+				},
+				setup: {
+					label: "every day",
+					title: "how I work.",
+					intro: "The skills and tools I use all the time to code, grouped by what each one solves.",
+					private: "private",
+				},
+				sometimes: {
+					label: "sometimes",
+					title: "now and then.",
+					intro: "These come in when the task calls for them. Most are for interface work.",
 				},
 				skills: {
 					label: "skills",
-					title: "skills I use in my work.",
+					title: "the ones I wrote.",
 					open: "open",
 					removed: "removed",
 					added: "added",

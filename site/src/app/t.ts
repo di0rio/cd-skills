@@ -2,31 +2,48 @@
 export default {
 	meta: {
 		description: {
-			pt: "Skills que escrevi para agentes de IA, como Claude Code, Codex e Cursor, trabalharem com as regras que uso no meu dia a dia. O código é aberto e a licença é MIT.",
-			en: "Skills I wrote to help AI agents like Claude Code, Codex and Cursor follow the rules I use in my own work. The code is open source under the MIT license.",
+			pt: "Como eu trabalho com agentes de IA: as skills e ferramentas que uso todo dia, as que entram de vez em quando e as que eu escrevi, com código aberto.",
+			en: "How I work with AI agents: the skills and tools I use every day, the ones I reach for now and then, and the ones I wrote, all open source.",
 		},
 	},
 	home: {
 		hero: {
 			eyebrow: {
-			pt: "// {count} skills para Claude Code e outros agentes",
-				en: "// {count} skills for Claude Code and other agents",
+				pt: "// como eu trabalho com agentes de IA",
+				en: "// how I work with AI agents",
 			},
 			line1: { pt: "regras para a IA", en: "rules so AI" },
 			line2: { pt: "trabalhar do meu jeito.", en: "works the way I do." },
 			sub: {
-			pt: "Cada skill vem em um `SKILL.md`, em português e inglês, e pode ser instalada com um comando. Código aberto, licença MIT.",
-				en: "Each skill is one `SKILL.md`, in Portuguese and English. One command installs it. Free, MIT.",
+				pt: "Meu setup pra codar: o que uso todo dia, o que entra de vez em quando e as {count} skills que eu escrevi, que você instala com um comando.",
+				en: "My coding setup: what I use every day, what I reach for now and then, and the {count} skills I wrote, which you can install with one command.",
 			},
-			browse: { pt: "ver as skills", en: "see the skills" },
+			browse: { pt: "ver o setup", en: "see the setup" },
 			avatar: {
 				pt: "Cauã, quem escreveu as skills",
 				en: "Cauã, who wrote the skills",
 			},
 		},
+		setup: {
+			label: { pt: "todo dia", en: "every day" },
+			title: { pt: "como eu trabalho.", en: "how I work." },
+			intro: {
+				pt: "As skills e ferramentas que uso o tempo todo pra codar, separadas pelo que cada uma resolve.",
+				en: "The skills and tools I use all the time to code, grouped by what each one solves.",
+			},
+			private: { pt: "privada", en: "private" },
+		},
+		sometimes: {
+			label: { pt: "às vezes", en: "sometimes" },
+			title: { pt: "de vez em quando.", en: "now and then." },
+			intro: {
+				pt: "Essas entram quando a tarefa pede. A maioria é pra interface.",
+				en: "These come in when the task calls for them. Most are for interface work.",
+			},
+		},
 		skills: {
 			label: { pt: "skills", en: "skills" },
-			title: { pt: "skills que fazem parte do meu trabalho.", en: "skills I use in my work." },
+			title: { pt: "as que eu escrevi.", en: "the ones I wrote." },
 			open: { pt: "ver skill", en: "open" },
 			removed: { pt: "removido", en: "removed" },
 			added: { pt: "adicionado", en: "added" },
@@ -73,7 +90,7 @@ export default {
 			higher: { pt: "maior é melhor", en: "higher is better" },
 			more: { pt: "pontos a mais", en: "points more" },
 			caption: {
-			pt: "Cada tarefa foi executada uma vez. Os resultados servem como referência inicial, não como prova conclusiva.",
+				pt: "Cada tarefa foi executada uma vez. Os resultados servem como referência inicial, não como prova conclusiva.",
 				en: "Each task ran once, so read it as a rough check, not proof.",
 			},
 			results: { pt: "ver os resultados", en: "see the results" },
@@ -83,7 +100,7 @@ export default {
 			title: { pt: "como funciona.", en: "how it works." },
 			step1: { pt: "instale a skill", en: "install the skill" },
 			text1: {
-			pt: "Um comando instala a pasta da skill no agente que você usa.",
+				pt: "Um comando instala a pasta da skill no agente que você usa.",
 				en: "One command copies the skill folder into your agent.",
 			},
 			step2: { pt: "o agente lê o SKILL.md", en: "the agent reads SKILL.md" },
