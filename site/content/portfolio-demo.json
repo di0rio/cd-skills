@@ -72,7 +72,7 @@
 			{
 				"term": "manual",
 				"text": {
-			"pt": "você grava no Recordly seguindo o roteiro. Esse modo serve para fluxos que usam janelas do sistema, como o seletor de arquivos.",
+					"pt": "você grava no Recordly seguindo o roteiro. Esse modo serve para fluxos que usam janelas do sistema, como o seletor de arquivos.",
 					"en": "you record in Recordly from the shot list. For flows that use system windows, like the file picker."
 				}
 			}
