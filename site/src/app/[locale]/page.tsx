@@ -10,9 +10,11 @@ import { Rich } from "@/components/rich";
 import { Section } from "@/components/section";
 import { walkItem } from "@/components/skill-blocks";
 import { SkillCard } from "@/components/skill-card";
+import { ToolRow } from "@/components/tool-row";
 import { Walkthrough } from "@/components/walkthrough";
 import { alternates, getT } from "@/i18n/server";
 import { content } from "@/lib/content";
+import { daily, sometimes } from "@/lib/setup";
 import { site } from "@/lib/site";
 import { installAll, installOne, skills } from "@/lib/skills";
 
@@ -62,7 +64,7 @@ export default async function Home() {
 				<div aria-hidden="true" className="grid-bg absolute inset-0 -z-10" />
 				<div className="min-w-0">
 					<p className="enter font-mono text-muted-foreground text-xs tracking-[0.1em] sm:text-sm">
-						{hero.eyebrow({ count: String(skills.length) })}
+						{hero.eyebrow}
 					</p>
 					<h1 className="display mt-6 text-[clamp(2.5rem,6.4vw,5.75rem)]">
 						<Decode text={hero.line1} />{" "}
@@ -71,7 +73,7 @@ export default async function Home() {
 						</span>
 					</h1>
 					<p className="enter mt-7 max-w-[44ch] text-lg text-muted-foreground sm:text-xl">
-						<Rich text={hero.sub} />
+						{hero.sub({ count: String(skills.length) })}
 					</p>
 					<div className="enter mt-9 max-w-[40rem]">
 						<InstallPanel
@@ -83,7 +85,7 @@ export default async function Home() {
 							aside={
 								<a
 									className="rounded-sm font-mono text-muted-foreground text-sm outline-none transition-colors duration-150 hover:text-foreground focus-visible:ring-2 focus-visible:ring-brand"
-									href="#skills"
+									href="#setup"
 								>
 									{hero.browse} <span aria-hidden="true">↓</span>
 								</a>
@@ -127,6 +129,59 @@ export default async function Home() {
 					/>
 				</div>
 			</section>
+
+			<Section
+				id="setup"
+				intro={copy.setup.intro}
+				label={copy.setup.label}
+				n={n++}
+				title={copy.setup.title}
+			>
+				<div className="border-b">
+					{daily.map(({ label, tools }) => (
+						<div
+							className="grid gap-x-10 border-t pt-6 md:grid-cols-[11rem_minmax(0,1fr)] md:pt-0"
+							data-reveal
+							key={label.pt}
+						>
+							<h3 className="font-mono text-brand-foreground text-sm md:pt-8">
+								{label[locale]}
+							</h3>
+							<ul>
+								{tools.map((tool) => (
+									<ToolRow
+										key={tool.name}
+										locale={locale}
+										privateLabel={copy.setup.private}
+										tool={tool}
+									/>
+								))}
+							</ul>
+						</div>
+					))}
+				</div>
+			</Section>
+
+			<Section
+				id="de-vez-em-quando"
+				intro={copy.sometimes.intro}
+				label={copy.sometimes.label}
+				n={n++}
+				title={copy.sometimes.title}
+			>
+				<ul className="relative grid border-t border-l sm:grid-cols-2">
+					<Corners />
+					{sometimes.map((tool) => (
+						<ToolRow
+							compact
+							key={tool.name}
+							locale={locale}
+							privateLabel={copy.setup.private}
+							tool={tool}
+						/>
+					))}
+				</ul>
+			</Section>
 
 			<Section
 				id="skills"
